@@ -1,0 +1,946 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for SecureX Family (app.securex.parent) by Secure Studios. Learn how we handle location, app usage, permissions, live view consent, SOS alerts, and data deletion.">
+  <meta name="theme-color" content="#0B1530">
+  <title>Privacy Policy — SecureX Family | Secure Studios</title>
+  <style>
+    :root {
+      --navy-950: #070D1F;
+      --navy-900: #0B1530;
+      --navy-800: #13214A;
+      --navy-700: #1C2E5E;
+      --emerald-600: #059669;
+      --emerald-500: #10B981;
+      --emerald-400: #34D399;
+      --emerald-tint: #ECFDF5;
+      --emerald-border: #A7F3D0;
+      --canvas: #F4F6FB;
+      --surface: #FFFFFF;
+      --surface-soft: #F8FAFC;
+      --ink: #0F172A;
+      --ink-muted: #475569;
+      --ink-faint: #64748B;
+      --line: #E2E8F0;
+      --amber-bg: #FFFBEB;
+      --amber-border: #FCD34D;
+      --amber-ink: #92400E;
+      --rose-bg: #FFF1F2;
+      --rose-border: #FECDD3;
+      --rose-ink: #9F1239;
+      --info-bg: #EFF6FF;
+      --info-border: #BFDBFE;
+      --info-ink: #1E40AF;
+      --radius: 16px;
+      --shadow: 0 4px 20px rgba(11, 21, 48, 0.06);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --canvas: #060B18;
+        --surface: #0F172A;
+        --surface-soft: #162036;
+        --ink: #F1F5F9;
+        --ink-muted: #CBD5E1;
+        --ink-faint: #94A3B8;
+        --line: #23304A;
+        --emerald-tint: rgba(16, 185, 129, 0.14);
+        --emerald-border: rgba(52, 211, 153, 0.35);
+        --amber-bg: rgba(245, 158, 11, 0.14);
+        --amber-border: rgba(251, 191, 36, 0.35);
+        --amber-ink: #FDE68A;
+        --rose-bg: rgba(244, 63, 94, 0.14);
+        --rose-border: rgba(251, 113, 133, 0.35);
+        --rose-ink: #FECDD3;
+        --info-bg: rgba(59, 130, 246, 0.14);
+        --info-border: rgba(96, 165, 250, 0.35);
+        --info-ink: #BFDBFE;
+        --shadow: 0 6px 24px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--ink);
+      background-color: var(--canvas);
+    }
+
+    a {
+      color: var(--emerald-600);
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover, a:focus-visible {
+      text-decoration: underline;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      a {
+        color: var(--emerald-400);
+      }
+    }
+
+    code, .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+      font-size: 0.9em;
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+      padding: 2px 6px;
+      border-radius: 6px;
+      word-break: break-word;
+    }
+
+    /* Hero Header */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-950) 0%, var(--navy-900) 52%, var(--navy-800) 100%);
+      color: #FFFFFF;
+      padding: 44px 20px 56px;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero::after {
+      content: "";
+      position: absolute;
+      width: 360px;
+      height: 360px;
+      border-radius: 50%;
+      right: -120px;
+      top: -120px;
+      background: radial-gradient(circle, rgba(16, 185, 129, 0.28) 0%, rgba(16, 185, 129, 0) 70%);
+      pointer-events: none;
+    }
+
+    .hero-inner {
+      max-width: 960px;
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+
+    .brand-icon {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: linear-gradient(135deg, var(--emerald-400), var(--emerald-600));
+      display: grid;
+      place-items: center;
+      box-shadow: 0 6px 18px rgba(16, 185, 129, 0.35);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.2;
+    }
+
+    .brand-name {
+      font-size: 1.05rem;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+
+    .brand-sub {
+      font-size: 0.82rem;
+      color: #CBD5E1;
+      font-weight: 500;
+    }
+
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(1.85rem, 4vw, 2.55rem);
+      font-weight: 800;
+      letter-spacing: -0.025em;
+      line-height: 1.18;
+    }
+
+    .hero-lead {
+      margin: 0;
+      max-width: 68ch;
+      color: #E2E8F0;
+      font-size: 1.02rem;
+    }
+
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      padding: 6px 13px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.18);
+      font-size: 0.84rem;
+      color: #F8FAFC;
+      font-weight: 500;
+    }
+
+    .badge-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald-400);
+      display: inline-block;
+    }
+
+    /* Main Layout */
+    .container {
+      max-width: 960px;
+      margin: -28px auto 0;
+      padding: 0 16px 64px;
+      position: relative;
+      z-index: 2;
+    }
+
+    /* Summary Grid */
+    .meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .meta-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+    }
+
+    .meta-label {
+      font-size: 0.74rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--ink-faint);
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+
+    .meta-value {
+      font-size: 0.96rem;
+      font-weight: 700;
+      color: var(--ink);
+      word-break: break-word;
+    }
+
+    /* Callout Banners */
+    .callout {
+      border-radius: 14px;
+      padding: 16px 20px;
+      margin: 0 0 20px;
+      border: 1px solid transparent;
+      font-size: 0.95rem;
+    }
+
+    .callout strong {
+      display: block;
+      margin-bottom: 4px;
+      font-size: 0.98rem;
+    }
+
+    .callout-emerald {
+      background: var(--emerald-tint);
+      border-color: var(--emerald-border);
+      color: var(--ink);
+    }
+
+    .callout-emerald strong {
+      color: var(--emerald-600);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .callout-emerald strong {
+        color: var(--emerald-400);
+      }
+    }
+
+    .callout-info {
+      background: var(--info-bg);
+      border-color: var(--info-border);
+      color: var(--info-ink);
+    }
+
+    .callout-amber {
+      background: var(--amber-bg);
+      border-color: var(--amber-border);
+      color: var(--amber-ink);
+    }
+
+    /* Cards / Sections */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      padding: 26px 26px;
+      margin-bottom: 18px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 20px;
+    }
+
+    @media (max-width: 600px) {
+      .card {
+        padding: 20px 18px;
+      }
+    }
+
+    .toc-list {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 6px 18px;
+      margin: 12px 0 0;
+      padding-left: 20px;
+    }
+
+    .toc-list li {
+      margin: 2px 0;
+      font-size: 0.93rem;
+    }
+
+    h2 {
+      margin: 0 0 12px;
+      font-size: 1.32rem;
+      font-weight: 800;
+      letter-spacing: -0.015em;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .sec-num {
+      display: inline-grid;
+      place-items: center;
+      min-width: 28px;
+      height: 28px;
+      padding: 0 6px;
+      border-radius: 8px;
+      background: var(--emerald-tint);
+      border: 1px solid var(--emerald-border);
+      color: var(--emerald-600);
+      font-size: 0.84rem;
+      font-weight: 800;
+      flex-shrink: 0;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .sec-num {
+        color: var(--emerald-400);
+      }
+    }
+
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 1.04rem;
+      font-weight: 700;
+      color: var(--ink);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--ink-muted);
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul, ol {
+      margin: 8px 0 14px;
+      padding-left: 22px;
+      color: var(--ink-muted);
+    }
+
+    li {
+      margin-bottom: 7px;
+    }
+
+    li strong {
+      color: var(--ink);
+    }
+
+    /* Tables */
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      margin: 12px 0 6px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 560px;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      text-align: left;
+      vertical-align: top;
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    th {
+      background: var(--surface-soft);
+      color: var(--ink);
+      font-weight: 700;
+      font-size: 0.82rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+
+    td {
+      color: var(--ink-muted);
+    }
+
+    .pill {
+      display: inline-block;
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .pill-yes {
+      background: var(--emerald-tint);
+      color: var(--emerald-600);
+      border: 1px solid var(--emerald-border);
+    }
+
+    @media (prefers-color-scheme: dark) {
+      .pill-yes {
+        color: var(--emerald-400);
+      }
+    }
+
+    .pill-opt {
+      background: var(--info-bg);
+      color: var(--info-ink);
+      border: 1px solid var(--info-border);
+    }
+
+    .pill-no {
+      background: var(--rose-bg);
+      color: var(--rose-ink);
+      border: 1px solid var(--rose-border);
+    }
+
+    /* Not Collected Grid */
+    .chip-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .chip-no {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 12px;
+      border-radius: 999px;
+      background: var(--rose-bg);
+      border: 1px solid var(--rose-border);
+      color: var(--rose-ink);
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    /* Contact Box */
+    .contact-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+      padding: 18px;
+      border-radius: 12px;
+      background: var(--surface-soft);
+      border: 1px solid var(--line);
+    }
+
+    .contact-item span {
+      display: block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--ink-faint);
+      font-weight: 700;
+      margin-bottom: 3px;
+    }
+
+    .contact-item strong,
+    .contact-item a {
+      font-size: 0.96rem;
+      word-break: break-word;
+    }
+
+    /* Footer */
+    footer {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 16px 40px;
+      text-align: center;
+      color: var(--ink-faint);
+      font-size: 0.86rem;
+    }
+
+    footer p {
+      color: var(--ink-faint);
+      margin-bottom: 4px;
+    }
+
+    /* Print */
+    @media print {
+      body {
+        background: #FFFFFF;
+        color: #000000;
+        font-size: 11pt;
+      }
+      .hero {
+        background: #0B1530 !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        padding: 24px 20px;
+      }
+      .container {
+        margin-top: 12px;
+        max-width: 100%;
+        padding: 0;
+      }
+      .card, .meta-card {
+        box-shadow: none;
+        break-inside: avoid;
+      }
+      a {
+        color: #059669;
+        text-decoration: underline;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="hero-inner">
+      <div class="brand">
+        <div class="brand-icon" aria-hidden="true">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            <path d="m9 12 2 2 4-4"></path>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">SecureX Family</span>
+          <span class="brand-sub">by Secure Studios</span>
+        </div>
+      </div>
+
+      <h1>Privacy Policy</h1>
+      <p class="hero-lead">
+        This Privacy Policy explains how <strong>Secure Studios</strong> collects, accesses, uses, stores, and protects information in the <strong>SecureX Family</strong> Android application (package name: <strong style="color:#A7F3D0;">app.securex.parent</strong>).
+      </p>
+
+      <div class="hero-badges">
+        <span class="badge"><span class="badge-dot"></span>Consent-First Family Safety</span>
+        <span class="badge">Zero Ads &amp; Zero Data Selling</span>
+        <span class="badge">Effective: December 27, 2026</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <!-- At-a-glance Metadata -->
+    <section class="meta-grid" aria-label="Application details">
+      <div class="meta-card">
+        <div class="meta-label">Application Name</div>
+        <div class="meta-value">SecureX Family</div>
+      </div>
+      <div class="meta-card">
+        <div class="meta-label">Package Name (Application ID)</div>
+        <div class="meta-value"><span class="mono">app.securex.parent</span></div>
+      </div>
+      <div class="meta-card">
+        <div class="meta-label">Developer</div>
+        <div class="meta-value">Secure Studios</div>
+      </div>
+      <div class="meta-card">
+        <div class="meta-label">Privacy Contact</div>
+        <div class="meta-value"><a href="mailto:amandeeprai365@gmail.com">amandeeprai365@gmail.com</a></div>
+      </div>
+    </section>
+
+    <!-- Prominent Disclosure Banner -->
+    <div class="callout callout-emerald" role="region" aria-label="Important safety and consent notice">
+      <strong>Consent-First Family Safety Notice (Prominent Disclosure)</strong>
+      SecureX Family is designed strictly for parents and legal guardians to help keep their own children safe with their knowledge and agreement. The app combines <strong>Parents Control</strong> and <strong>Kids Mode</strong>. It is never hidden, never operates in stealth mode, shows what is shared before pairing is completed, and requires explicit approval for every live camera, screen, or audio request. Using this app to monitor an adult or anyone without their knowledge and consent is strictly prohibited.
+    </div>
+
+    <!-- Table of Contents -->
+    <nav class="card" aria-label="Contents">
+      <h2 style="font-size:1.08rem; margin-bottom:6px;">Quick Navigation</h2>
+      <ol class="toc-list">
+        <li><a href="#who-we-are">Who We Are &amp; Scope</a></li>
+        <li><a href="#info-we-collect">Information We Collect &amp; Use</a></li>
+        <li><a href="#permissions">Android Permissions Explained</a></li>
+        <li><a href="#not-collected">Data We Do NOT Collect</a></li>
+        <li><a href="#storage-third-parties">Storage, OpenStreetMap &amp; Third Parties</a></li>
+        <li><a href="#security">Data Security</a></li>
+        <li><a href="#retention-deletion">Data Retention &amp; Deletion</a></li>
+        <li><a href="#children">Children’s Privacy</a></li>
+        <li><a href="#rights">Your Privacy Rights</a></li>
+        <li><a href="#subscriptions">Subscriptions &amp; Free Trial</a></li>
+        <li><a href="#changes">Changes to This Policy</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ol>
+    </nav>
+
+    <!-- 1. Who We Are & Scope -->
+    <section class="card" id="who-we-are">
+      <h2><span class="sec-num">1</span>Who We Are &amp; Scope</h2>
+      <p>
+        <strong>SecureX Family</strong> (version <code>1.0.0</code>, package name <code>app.securex.parent</code>) is published by <strong>Secure Studios</strong> on the Google Play Store.
+      </p>
+      <p>
+        This policy applies to all features within SecureX Family, including:
+      </p>
+      <ul>
+        <li><strong>Parents Control Mode:</strong> Family dashboard, device pairing using a 9-digit code and 3-digit verification check number, OpenStreetMap location map and safe zones (geofences), daily and 7-day screen time summaries, app lists and usage controls, pause-all controls, safety alerts feed (including SOS), notification view, account management, and subscription/free trial screens.</li>
+        <li><strong>Kids Mode:</strong> Onboarding walkthrough, transparent disclosure &amp; pairing confirmation, setup wizard displaying live Android permission statuses, pulsing safety status screen, "What's shared" sheet, consent prompts for live camera/screen/audio requests (with <strong>Allow</strong> / <strong>Not now</strong> and <strong>Stop</strong> controls), one-tap <strong>Send SOS alert</strong> button, and device disconnect/unpair option.</li>
+      </ul>
+    </section>
+
+    <!-- 2. Information We Collect & Use -->
+    <section class="card" id="info-we-collect">
+      <h2><span class="sec-num">2</span>Information We Collect &amp; How We Use It</h2>
+      <p>
+        We practice data minimization and only access information needed to deliver the family safety features you enable.
+      </p>
+
+      <h3>A. Parent Account &amp; Family Settings</h3>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Data Type</th>
+              <th>Purpose</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Profile details:</strong> Name, email address, account ID, and sign-in method (email/password or Google account label).</td>
+              <td>Create, display, and manage your parent profile and family account inside the app.</td>
+            </tr>
+            <tr>
+              <td><strong>Family controls &amp; rules:</strong> Custom device names, avatar keys, safe zones (name, latitude, longitude, radius, enter/exit alert toggles), daily screen time limits, blocked/paused apps, and pause-all state.</td>
+              <td>Apply safety rules, display safe-zone boundaries on the map, and trigger relevant alerts.</td>
+            </tr>
+            <tr>
+              <td><strong>Pairing records:</strong> Temporary 9-digit pairing codes (valid for 10 minutes), 3-digit verification check numbers, device model, and confirmation status.</td>
+              <td>Securely pair a child’s device with the intended parent account and prevent accidental or unauthorized linking.</td>
+            </tr>
+            <tr>
+              <td><strong>Alerts &amp; notification preferences:</strong> Safety alert history (SOS, safe zone arrival/exit, device paired/unpaired, low battery, app limit/block events) and instant-alert toggle preference.</td>
+              <td>Show timely family safety updates inside the Alerts tab.</td>
+            </tr>
+            <tr>
+              <td><strong>Plan / trial status:</strong> Free plan, 3-day free trial status, and renewal metadata.</td>
+              <td>Determine feature access (such as device limits and history display window). Payment card or banking details are never collected by SecureX Family.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>B. Child Device Information (Kids Mode)</h3>
+      <ul>
+        <li><strong>Location Data (Approximate &amp; Precise):</strong> When location permission is granted, the app accesses location coordinates (latitude, longitude, accuracy, and timestamp) to show the device’s position on the parent map, evaluate safe zones, and provide context for SOS alerts.</li>
+        <li><strong>App Usage &amp; Screen Time:</strong> When Android <em>Usage Access</em> is granted by the user, SecureX Family reads foreground app usage events via Android’s <code>UsageStatsManager</code> to calculate daily screen time minutes and display usage summaries.</li>
+        <li><strong>Installed Launcher Apps:</strong> The app can query launcher apps installed on the device (app label, package name, and whether it is a system app) so parents can review apps and configure screen time or block rules.</li>
+        <li><strong>Device Status &amp; Telemetry:</strong> Battery percentage, charging state, network connectivity type (Wi-Fi, cellular, or offline), Android OS version, device manufacturer/model, app version, battery optimization status, Do Not Disturb / audible status, and granted/denied state of SecureX permissions.</li>
+        <li><strong>Notifications (Optional):</strong> Only if the user explicitly enables Android <em>Notification Access</em> for the app, notification summaries (app name, title, text, and timestamp) are intended solely for display to the paired parent. System alert notifications posted by SecureX Family use Android’s notification permission.</li>
+        <li><strong>Live Camera, Screen &amp; One-Way Audio (Consent-Only):</strong> Camera and microphone permissions are <strong>optional</strong>. When a parent requests a live camera, screen, or audio check, the child must tap <strong>Allow</strong> (or may tap <strong>Not now</strong>) each time. While sharing is active, a clear <strong>Stop</strong> control is displayed. SecureX Family does not secretly activate the camera or microphone and does not record or sell live media.</li>
+        <li><strong>SOS Emergency Alerts:</strong> When the child taps <strong>Send SOS alert</strong> in Kids Mode, a high-priority SOS alert is created immediately for the paired parent with timestamp and device context.</li>
+      </ul>
+    </section>
+
+    <!-- 3. Android Permissions Explained -->
+    <section class="card" id="permissions">
+      <h2><span class="sec-num">3</span>Android Permissions Explained</h2>
+      <p>
+        Below is a complete list of permissions declared in the SecureX Family Android manifest (<code>app.securex.parent</code>) and special Android system toggles referenced by the setup wizard:
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Permission / Toggle</th>
+              <th>Requirement</th>
+              <th>Why SecureX Family Uses It</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+              <td><span class="pill pill-yes">Install-time</span></td>
+              <td>Download OpenStreetMap map tiles for the family map and detect whether the device is on Wi-Fi, cellular, or offline.</td>
+            </tr>
+            <tr>
+              <td><code>ACCESS_COARSE_LOCATION</code> &amp; <code>ACCESS_FINE_LOCATION</code></td>
+              <td><span class="pill pill-opt">Runtime</span></td>
+              <td>Read device location when granted to power the family map, safe-zone checks, and SOS location context.</td>
+            </tr>
+            <tr>
+              <td><code>POST_NOTIFICATIONS</code></td>
+              <td><span class="pill pill-opt">Runtime (Android 13+)</span></td>
+              <td>Display safety alerts, active status notices, and live view permission request prompts.</td>
+            </tr>
+            <tr>
+              <td><code>PACKAGE_USAGE_STATS</code> (Usage Access)</td>
+              <td><span class="pill pill-opt">Special Access</span></td>
+              <td>Read daily app usage duration from Android <code>UsageStatsManager</code> to calculate screen time today and support app controls.</td>
+            </tr>
+            <tr>
+              <td><code>CAMERA</code></td>
+              <td><span class="pill pill-opt">Optional Runtime</span></td>
+              <td>Used only if granted and only when the child explicitly allows a live camera view request. Hardware is not required.</td>
+            </tr>
+            <tr>
+              <td><code>RECORD_AUDIO</code></td>
+              <td><span class="pill pill-opt">Optional Runtime</span></td>
+              <td>Used only if granted and only when the child explicitly allows a one-way live audio request. Hardware is not required.</td>
+            </tr>
+            <tr>
+              <td><code>&lt;queries&gt;</code> Launcher Intents &amp; <code>mailto:</code></td>
+              <td><span class="pill pill-yes">Manifest Query</span></td>
+              <td>List installed launcher apps for parental controls and support opening your email app for contact/support links.</td>
+            </tr>
+            <tr>
+              <td>Battery Optimization Exemption, Overlay &amp; Notification Access Status</td>
+              <td><span class="pill pill-opt">User-Controlled Settings</span></td>
+              <td>Checked in Kids Mode setup so users can see whether Android settings are enabled; SecureX Family never toggles these silently.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        <em>Note:</em> Camera, microphone, and GPS hardware are marked optional (<code>android:required="false"</code>) so the app works across devices without those components. You can grant, deny, or revoke any runtime or special permission at any time in Android Settings.
+      </p>
+    </section>
+
+    <!-- 4. Data We Do NOT Collect -->
+    <section class="card" id="not-collected">
+      <h2><span class="sec-num">4</span>Data We Do NOT Collect</h2>
+      <p>
+        To protect your family’s privacy and comply with Google Play Developer Program policies, SecureX Family does <strong>not</strong> access, collect, sell, or share any of the following:
+      </p>
+      <div class="chip-grid" aria-label="Data not collected">
+        <span class="chip-no">✕ Contacts &amp; Address Book</span>
+        <span class="chip-no">✕ SMS / MMS Messages</span>
+        <span class="chip-no">✕ Call Logs &amp; Phone History</span>
+        <span class="chip-no">✕ Photos, Videos &amp; Files (No Broad Storage Access)</span>
+        <span class="chip-no">✕ Web Browsing History</span>
+        <span class="chip-no">✕ Advertising ID (AAID)</span>
+        <span class="chip-no">✕ Payment Card / Bank Details</span>
+        <span class="chip-no">✕ Biometric Identifiers</span>
+        <span class="chip-no">✕ Stealth / Hidden Audio or Video</span>
+      </div>
+      <p style="margin-top:14px;">
+        SecureX Family contains <strong>no third-party advertising</strong>, <strong>no ad SDKs</strong>, and <strong>no data-broker tracking</strong>. We never request broad storage permissions such as <code>READ_EXTERNAL_STORAGE</code>, <code>READ_MEDIA_IMAGES</code>, or <code>READ_MEDIA_VIDEO</code>, and we do not use dynamic code loading.
+      </p>
+    </section>
+
+    <!-- 5. Storage, OpenStreetMap & Third Parties -->
+    <section class="card" id="storage-third-parties">
+      <h2><span class="sec-num">5</span>Data Storage, OpenStreetMap &amp; Third-Party Services</h2>
+
+      <h3>Local Device Storage (Current Release)</h3>
+      <p>
+        In the current version (<code>1.0.0</code>) of SecureX Family, parent profiles, paired device records, sample/recorded location fixes, safe zones, screen time and usage logs, app lists, notification logs, alerts, and user preferences are stored <strong>locally on your device</strong> using Android’s private app storage:
+      </p>
+      <ul>
+        <li><strong>Room Database (SQLite):</strong> Stores parent profile, device records, pairing codes, geofences, location fixes, usage entries, installed apps, notifications, and safety alerts inside the app’s sandboxed storage.</li>
+        <li><strong>Jetpack DataStore &amp; SharedPreferences:</strong> Stores session flags (such as onboarding completion, active mode, instant alerts toggle, Kids Mode setup progress, and whether a permission prompt was previously requested).</li>
+      </ul>
+
+      <div class="callout callout-info">
+        <strong>Future Cloud &amp; Real-Time Services</strong>
+        If cloud synchronization, remote push notifications, remote authentication, crash analytics, or encrypted peer-to-peer WebRTC live media streaming are enabled in a future production release (for example across two separate physical devices), Secure Studios will update this Privacy Policy and the Google Play Data Safety section <strong>before</strong> rolling out those features so you always know what is transmitted off-device and which service providers process it.
+      </div>
+
+      <h3>OpenStreetMap (Map Tiles)</h3>
+      <p>
+        To display interactive maps inside Parents Control, SecureX Family uses the open-source <strong>osmdroid</strong> library to download map tiles from <strong>OpenStreetMap</strong> tile servers. When tiles are loaded, those servers technically receive your device’s IP address, app user-agent header (<code>app.securex.parent</code>), and the geographic area being viewed. OpenStreetMap does not receive your name, email address, or child’s identity from SecureX Family.
+      </p>
+      <p>
+        OpenStreetMap’s handling of tile requests is governed by the OpenStreetMap Foundation Privacy Policy:
+        <a href="https://osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener noreferrer">osmfoundation.org/wiki/Privacy_Policy</a>.
+      </p>
+
+      <h3>Google Play</h3>
+      <p>
+        If distributed via Google Play, app downloads, updates, and any future paid subscriptions are processed by Google Play under Google’s Privacy Policy:
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">policies.google.com/privacy</a>.
+      </p>
+
+      <h3>No Sale or Advertising Sharing</h3>
+      <p>
+        Secure Studios does <strong>not</strong> sell personal information, rent user lists, or share family data with advertisers or marketers. We may only disclose information if legally required to do so by applicable law, court order, or valid government request.
+      </p>
+    </section>
+
+    <!-- 6. Data Security -->
+    <section class="card" id="security">
+      <h2><span class="sec-num">6</span>Data Security</h2>
+      <p>
+        We use technical and organizational safeguards designed to protect your information:
+      </p>
+      <ul>
+        <li><strong>Android App Sandboxing:</strong> Local databases and preferences are stored within Android’s private app sandbox, isolated from other apps on the device.</li>
+        <li><strong>Encrypted Network Connections:</strong> Network requests (such as loading map tiles) are configured using Android’s Network Security Configuration with HTTPS/TLS encryption.</li>
+        <li><strong>Verification-Based Pairing:</strong> Pairing flows use expiring 9-digit pairing codes (10-minute lifetime) combined with a 3-digit verification check number and explicit parent/child confirmation steps.</li>
+        <li><strong>No Hardcoded Admin Secrets:</strong> No private backend credentials or admin API keys are embedded inside the application.</li>
+        <li><strong>Device Backup Notice:</strong> Android’s standard backup configuration (<code>allowBackup</code>) may include app data in your personal encrypted Android device backup depending on your phone’s system settings. You can control device backups in Android Settings.</li>
+      </ul>
+      <p>
+        No method of electronic storage or transmission is 100% secure, so we also recommend protecting your phone with a screen lock PIN, password, or biometric unlock.
+      </p>
+    </section>
+
+    <!-- 7. Data Retention & Deletion -->
+    <section class="card" id="retention-deletion">
+      <h2><span class="sec-num">7</span>Data Retention &amp; How to Delete Your Data</h2>
+      <p>
+        You remain in complete control of your data and can delete it at any time using any of the methods below:
+      </p>
+      <ul>
+        <li><strong>Remove a Paired Device:</strong> Open <em>Parents Control → select device → Device settings → Remove device</em>. This deletes that device’s location fixes, safe zones, usage records, installed app list, notifications, and associated alerts.</li>
+        <li><strong>Disconnect Kids Mode:</strong> On Kids Mode, tap the unpair/disconnect option to unlink the device and stop sharing immediately.</li>
+        <li><strong>Delete Your Account (Full In-App Deletion):</strong> Open <em>Parents Control → Account → Settings → Delete account</em> and confirm. This permanently removes your SecureX Family profile and every paired device and associated record stored in the app.</li>
+        <li><strong>Revoke Permissions:</strong> Turn off Location, Camera, Microphone, Notifications, or Usage Access at any time via <em>Android Settings → Apps → SecureX Family → Permissions / Special app access</em>.</li>
+        <li><strong>Clear Storage or Uninstall:</strong> Clearing app storage in Android Settings or uninstalling SecureX Family permanently deletes all locally stored app data from that device.</li>
+        <li><strong>Request Assistance by Email:</strong> If you need help deleting data or have a privacy request, email <a href="mailto:amandeeprai365@gmail.com">amandeeprai365@gmail.com</a> with the subject line <em>"SecureX Family — Data Deletion Request"</em>. We aim to respond within 7 business days (and no later than 30 days).</li>
+      </ul>
+      <p>
+        <em>Note:</em> Deleting your account or uninstalling the app does not automatically cancel an active Google Play subscription (if one is purchased in the future). Subscriptions must be canceled in <em>Google Play Store → Payments &amp; subscriptions → Subscriptions</em>.
+      </p>
+    </section>
+
+    <!-- 8. Children's Privacy -->
+    <section class="card" id="children">
+      <h2><span class="sec-num">8</span>Children’s Privacy</h2>
+      <p>
+        SecureX Family’s <strong>Parents Control</strong> features are intended for adults (parents and legal guardians aged 18 and over). Children do not create independent parent accounts or make purchases.
+      </p>
+      <p>
+        <strong>Kids Mode</strong> is intended to be set up only by a parent or legal guardian on a child’s device with transparent disclosure. Before Kids Mode completes setup, it clearly explains what information is shared (location, app usage, optional notifications, and device status) and requires explicit consent for live view requests.
+      </p>
+      <p>
+        We do not knowingly collect personal information directly from children without verifiable parental involvement and consent. If you are a parent or guardian and believe a child’s information has been provided without your consent, please contact us at <a href="mailto:amandeeprai365@gmail.com">amandeeprai365@gmail.com</a> so we can promptly review and assist with deletion.
+      </p>
+    </section>
+
+    <!-- 9. Your Privacy Rights -->
+    <section class="card" id="rights">
+      <h2><span class="sec-num">9</span>Your Privacy Rights</h2>
+      <p>
+        Depending on where you live (including rights under India’s Digital Personal Data Protection Act, 2023 [DPDP Act], the European Union / UK GDPR, and applicable US state privacy laws such as CCPA/CPRA), you may have the right to:
+      </p>
+      <ul>
+        <li><strong>Access</strong> information held about you or your paired devices.</li>
+        <li><strong>Correct</strong> inaccurate profile or device details (such as editing your name or device nicknames directly inside the app).</li>
+        <li><strong>Delete</strong> your profile and paired device records.</li>
+        <li><strong>Withdraw consent</strong> at any time by revoking Android permissions, declining live view prompts, unpairing a device, or deleting your account.</li>
+        <li><strong>Non-discrimination</strong> for exercising your privacy rights.</li>
+        <li><strong>Submit a grievance or complaint</strong> to us at <a href="mailto:amandeeprai365@gmail.com">amandeeprai365@gmail.com</a>, or to your local data protection authority if unresolved.</li>
+      </ul>
+    </section>
+
+    <!-- 10. Subscriptions & Free Trial -->
+    <section class="card" id="subscriptions">
+      <h2><span class="sec-num">10</span>Subscriptions &amp; Free Trial</h2>
+      <p>
+        SecureX Family includes plan screens for the Free plan and a 3-day free trial preview of Premium features (such as higher device limits, live view consent requests, and 30-day history view). In the current build (<code>1.0.0</code>), paid Google Play Billing checkout is a placeholder and no real payment is charged through the app. If Google Play Billing subscriptions are activated in a future update, all transactions will be processed solely by Google Play and we will never collect or store your card details.
+      </p>
+    </section>
+
+    <!-- 11. Changes to This Policy -->
+    <section class="card" id="changes">
+      <h2><span class="sec-num">11</span>Changes to This Privacy Policy</h2>
+      <p>
+        Secure Studios may update this Privacy Policy from time to time to reflect app updates, new features, or legal/Google Play requirements. When we make changes, we will update the <strong>Effective Date</strong> and <strong>Last Updated</strong> date at the top of this page. For significant changes (such as introducing cloud data sync or new data types), we will provide clear notice in the app or on the Google Play Store listing prior to those changes taking effect.
+      </p>
+    </section>
+
+    <!-- 12. Contact Us -->
+    <section class="card" id="contact">
+      <h2><span class="sec-num">12</span>Contact Us</h2>
+      <p>
+        If you have questions, concerns, feedback, or data requests regarding this Privacy Policy or SecureX Family, please contact the developer:
+      </p>
+      <div class="contact-box">
+        <div class="contact-item">
+          <span>Developer / Publisher</span>
+          <strong>Secure Studios</strong>
+        </div>
+        <div class="contact-item">
+          <span>App Name</span>
+          <strong>SecureX Family</strong>
+        </div>
+        <div class="contact-item">
+          <span>Package Name</span>
+          <strong class="mono">app.securex.parent</strong>
+        </div>
+        <div class="contact-item">
+          <span>Privacy &amp; Support Email</span>
+          <a href="mailto:amandeeprai365@gmail.com"><strong>amandeeprai365@gmail.com</strong></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Secure Studios. All rights reserved.</p>
+    <p>Privacy Policy for <strong>SecureX Family</strong> (<code>app.securex.parent</code>) &middot; Last updated: December 27, 2026</p>
+  </footer>
+
+</body>
+</html>
